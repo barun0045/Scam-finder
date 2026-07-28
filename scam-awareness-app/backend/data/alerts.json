@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Rise in 'Digital Arrest' Impersonation Calls",
+    "date": "2026-07-20",
+    "severity": "High",
+    "description": "Scammers posing as police or customs officials are using video calls to intimidate victims into transferring money under threat of arrest. Remember: no agency conducts arrests or investigations over a phone/video call."
+  },
+  {
+    "id": 2,
+    "title": "Fake Electricity Bill Disconnection SMS",
+    "date": "2026-07-15",
+    "severity": "Medium",
+    "description": "Messages claiming your electricity connection will be cut tonight due to unpaid bills are circulating widely, directing victims to install remote-access apps. Never install apps or click links from such messages."
+  },
+  {
+    "id": 3,
+    "title": "Fraudulent 'Refund' UPI Collect Requests",
+    "date": "2026-07-08",
+    "severity": "Medium",
+    "description": "Online marketplace scammers are sending UPI collect requests disguised as refunds. Entering your UPI PIN on these approves an outgoing payment, not a refund."
+  },
+  {
+    "id": 4,
+    "title": "Fake Investment Groups on Messaging Apps",
+    "date": "2026-06-29",
+    "severity": "High",
+    "description": "Groups promising guaranteed daily returns on stock/crypto trading are being used to defraud investors of large sums before disappearing."
+  }
+]

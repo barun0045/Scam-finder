@@ -1,0 +1,38 @@
+[
+  {
+    "category": "General Cyber Hygiene",
+    "tips": [
+      "Use strong, unique passwords for each account and enable two-factor authentication wherever possible.",
+      "Keep your phone and computer software updated to patch security vulnerabilities.",
+      "Avoid using public Wi-Fi for banking or entering sensitive information.",
+      "Regularly review your bank and card statements for unfamiliar transactions."
+    ]
+  },
+  {
+    "category": "Phone & Messages",
+    "tips": [
+      "Never share OTPs, PINs, CVVs, or passwords with anyone, including people claiming to be bank staff.",
+      "Be suspicious of urgent, fear-based, or too-good-to-be-true messages.",
+      "Verify unknown callers by hanging up and calling the organization's official number.",
+      "Don't click links in unsolicited SMS or WhatsApp messages."
+    ]
+  },
+  {
+    "category": "Online Shopping & Payments",
+    "tips": [
+      "Shop only on official or well-known websites and apps.",
+      "Remember: you only need a UPI PIN to send money, never to receive it.",
+      "Check seller ratings and reviews before making a purchase from a new site.",
+      "Prefer cash-on-delivery or trusted payment gateways for unfamiliar sellers."
+    ]
+  },
+  {
+    "category": "Social Media & Job Offers",
+    "tips": [
+      "Be cautious of unsolicited job offers with unrealistic pay for minimal work.",
+      "Never pay money to 'secure' a job, prize, or investment opportunity.",
+      "Verify company legitimacy through official websites, not just chat handles.",
+      "Limit the personal information you share publicly on social media profiles."
+    ]
+  }
+]

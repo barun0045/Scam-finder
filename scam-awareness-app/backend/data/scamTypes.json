@@ -1,0 +1,114 @@
+[
+  {
+    "id": "otp",
+    "name": "OTP Scam",
+    "icon": "🔐",
+    "summary": "Fraudsters trick victims into sharing One-Time Passwords to access bank accounts or wallets.",
+    "howItWorks": "The scammer calls or messages pretending to be from your bank, delivery service, or a government body. They create urgency (e.g. 'your card will be blocked') and ask you to share the OTP you just received to 'verify' or 'cancel' a transaction.",
+    "examples": [
+      "'Your KYC will expire today, share the OTP sent to your number to keep it active.'",
+      "A caller claiming to be from your bank asks you to read out the OTP to 'reverse a wrong transaction.'"
+    ],
+    "prevention": [
+      "Never share an OTP with anyone, even if they claim to be from your bank.",
+      "Banks and legitimate companies never ask for OTPs over call/SMS/WhatsApp.",
+      "If pressured to act 'urgently', hang up and call the official customer care number."
+    ]
+  },
+  {
+    "id": "upi",
+    "name": "UPI / Payment Scam",
+    "icon": "💸",
+    "summary": "Victims are tricked into approving payment requests instead of receiving money, or sending money to fake collectors.",
+    "howItWorks": "Scammers send a 'collect request' disguised as a refund or send a QR code, and ask the victim to scan/enter their UPI PIN to 'receive' money — this actually authorizes an outgoing payment.",
+    "examples": [
+      "A buyer on an online marketplace sends a QR code saying 'scan this to receive payment'.",
+      "A fake customer support number sends a payment request labelled as a refund."
+    ],
+    "prevention": [
+      "You never need to enter a UPI PIN to receive money — only to send it.",
+      "Never scan QR codes or accept payment requests from unknown people.",
+      "Verify seller/buyer identity independently before any transaction."
+    ]
+  },
+  {
+    "id": "phishing",
+    "name": "Phishing",
+    "icon": "🎣",
+    "summary": "Fake emails, SMS, or websites designed to steal login credentials or personal data.",
+    "howItWorks": "A message impersonates a trusted brand (bank, e-commerce site, courier) with a link to a fake but convincing login page. Entering credentials there sends them straight to the attacker.",
+    "examples": [
+      "An email claiming 'unusual login detected, verify your account now' with a link to a fake login page.",
+      "An SMS about a 'pending parcel delivery fee' with a shortened link."
+    ],
+    "prevention": [
+      "Check the sender's actual email address / URL carefully, not just the display name.",
+      "Never click links in unexpected messages — go to the official site/app directly.",
+      "Look for spelling mistakes, mismatched domains, and generic greetings."
+    ]
+  },
+  {
+    "id": "job",
+    "name": "Fake Job / Work-From-Home Scam",
+    "icon": "💼",
+    "summary": "Fraudulent job offers that require upfront 'registration' fees or task payments.",
+    "howItWorks": "Victims are offered easy, high-paying work (data entry, app rating, part-time tasks) via WhatsApp/Telegram, then asked to pay a 'security deposit' or complete paid tasks that never pay out.",
+    "examples": [
+      "'Earn ₹5000/day rating YouTube videos, pay ₹500 registration to start.'",
+      "A recruiter offers a job with no interview and asks for money to 'process documents'."
+    ],
+    "prevention": [
+      "Legitimate employers never ask you to pay to get hired.",
+      "Verify the company's official website and reviews independently.",
+      "Be suspicious of jobs offered purely over chat apps with no formal process."
+    ]
+  },
+  {
+    "id": "lottery",
+    "name": "Lottery / Prize Scam",
+    "icon": "🎁",
+    "summary": "Messages claiming you've won a prize you never entered for, asking for a fee to release it.",
+    "howItWorks": "A call, email, or message announces a lottery/prize win and asks for 'processing fees', 'taxes', or personal/bank details to release the winnings — which never arrive.",
+    "examples": [
+      "'Congratulations! You've won $1,000,000 in the international lottery.'",
+      "A message asking for bank details to 'transfer your prize money'."
+    ],
+    "prevention": [
+      "You cannot win a lottery you never entered.",
+      "Never pay any fee to 'claim' winnings.",
+      "Do not share personal or banking details with unknown callers."
+    ]
+  },
+  {
+    "id": "invest",
+    "name": "Investment / Trading Scam",
+    "icon": "📈",
+    "summary": "Fake investment schemes promising unrealistically high, guaranteed returns.",
+    "howItWorks": "Scammers advertise trading groups, crypto schemes, or stock tips promising guaranteed daily returns, often via social media ads or Telegram groups, and disappear after collecting funds.",
+    "examples": [
+      "A Telegram group promising '10% daily guaranteed returns' on crypto trading.",
+      "A social media ad for a stock-tip service with fake screenshots of profits."
+    ],
+    "prevention": [
+      "No legitimate investment guarantees fixed, high daily returns.",
+      "Only invest through SEBI/RBI registered platforms and advisors.",
+      "Be wary of pressure to invest quickly or recruit others."
+    ]
+  },
+  {
+    "id": "impersonation",
+    "name": "Impersonation Scam",
+    "icon": "🕵️",
+    "summary": "Scammers pose as police, government officials, or company executives to intimidate victims.",
+    "howItWorks": "A caller claims to be from the police, customs, or a government agency, alleging your name is linked to an illegal package or crime, and demands money or personal details to 'resolve' it (often called 'digital arrest' scams).",
+    "examples": [
+      "A 'customs officer' call claiming a parcel with drugs was found in your name.",
+      "A video call from someone in a fake police uniform demanding money to avoid arrest."
+    ],
+    "prevention": [
+      "Government agencies do not conduct investigations or demand money over phone/video calls.",
+      "Never share personal details or make payments based on phone threats.",
+      "Verify by visiting the nearest police station or calling official helplines."
+    ]
+  }
+]

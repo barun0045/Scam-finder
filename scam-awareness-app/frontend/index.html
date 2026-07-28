@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Scam Awareness Portal</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">🛡️ Scam Awareness Portal</div>
+    <nav>
+      <button class="nav-btn active" data-page="home">Home</button>
+      <button class="nav-btn" data-page="scam-types">Scam Types</button>
+      <button class="nav-btn" data-page="scam-checker">Scam Checker</button>
+      <button class="nav-btn" data-page="report">Report Scam</button>
+      <button class="nav-btn" data-page="safety-tips">Safety Tips</button>
+      <button class="nav-btn" data-page="alerts">Latest Alerts</button>
+    </nav>
+  </header>
+
+  <main id="app">
+
+    <!-- HOME -->
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <h1>Stay Alert. Stay Safe.</h1>
+        <p>Learn about common scams, check suspicious messages instantly, report incidents, and stay updated on the latest threats.</p>
+      </div>
+      <div class="card-grid">
+        <div class="feature-card" data-page="scam-types">
+          <div class="icon">📚</div>
+          <h3>Scam Types</h3>
+          <p>Explore common scam categories like OTP, UPI, phishing and more.</p>
+        </div>
+        <div class="feature-card" data-page="scam-checker">
+          <div class="icon">🔍</div>
+          <h3>Scam Checker</h3>
+          <p>Paste a URL, email, phone number or message to analyze it instantly.</p>
+        </div>
+        <div class="feature-card" data-page="report">
+          <div class="icon">📝</div>
+          <h3>Report Scam</h3>
+          <p>Report a scam you encountered to help build community awareness.</p>
+        </div>
+        <div class="feature-card" data-page="safety-tips">
+          <div class="icon">✅</div>
+          <h3>Safety Tips</h3>
+          <p>Read prevention guidelines and cyber safety best practices.</p>
+        </div>
+        <div class="feature-card" data-page="alerts">
+          <div class="icon">📢</div>
+          <h3>Latest Alerts</h3>
+          <p>View recent scam alerts and awareness updates.</p>
+        </div>
+      </div>
+
+      <div class="emergency-box" id="emergency-box">
+        <h3>🚨 Emergency Contacts / Cyber Crime Help</h3>
+        <div id="emergency-list" class="emergency-list">Loading...</div>
+      </div>
+    </section>
+
+    <!-- SCAM TYPES -->
+    <section id="page-scam-types" class="page">
+      <h2>Scam Types</h2>
+      <p class="subtitle">Read details &amp; examples of common scams so you can recognize them.</p>
+      <div id="scam-types-list" class="scam-types-list">Loading...</div>
+    </section>
+
+    <!-- SCAM CHECKER -->
+    <section id="page-scam-checker" class="page">
+      <h2>Scam Checker</h2>
+      <p class="subtitle">Enter a URL, email, phone number, or message to analyze it for scam indicators.</p>
+
+      <form id="checker-form" class="form-card">
+        <label for="input-type">Input Type</label>
+        <select id="input-type" name="inputType">
+          <option value="url">URL</option>
+          <option value="email">Email</option>
+          <option value="phone">Phone Number</option>
+          <option value="message" selected>Message / SMS Text</option>
+        </select>
+
+        <label for="checker-input">Paste the content here</label>
+        <textarea id="checker-input" rows="5" placeholder="e.g. 'Your KYC will expire today. Click http://kyc-verify-bank.xyz to update now!'"></textarea>
+
+        <button type="submit" class="btn-primary">Analyse</button>
+      </form>
+
+      <div id="checker-result" class="result-card hidden"></div>
+    </section>
+
+    <!-- REPORT SCAM -->
+    <section id="page-report" class="page">
+      <h2>Report Scam</h2>
+      <p class="subtitle">Fill in the details below. All fields except description are optional.</p>
+
+      <form id="report-form" class="form-card">
+        <label for="report-scamType">Scam Type</label>
+        <select id="report-scamType" name="scamType">
+          <option value="OTP Scam">OTP Scam</option>
+          <option value="UPI / Payment Scam">UPI / Payment Scam</option>
+          <option value="Phishing">Phishing</option>
+          <option value="Fake Job / Work-From-Home Scam">Fake Job / Work-From-Home Scam</option>
+          <option value="Lottery / Prize Scam">Lottery / Prize Scam</option>
+          <option value="Investment / Trading Scam">Investment / Trading Scam</option>
+          <option value="Impersonation Scam">Impersonation Scam</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="report-description">Description *</label>
+        <textarea id="report-description" rows="5" required placeholder="Describe what happened..."></textarea>
+
+        <label for="report-contact">Scammer's Contact Info (phone/email/URL, if known)</label>
+        <input type="text" id="report-contact" placeholder="e.g. +91XXXXXXXXXX or scam@example.com" />
+
+        <label for="report-date">Date it Occurred</label>
+        <input type="date" id="report-date" />
+
+        <label for="report-name">Your Name (optional — leave blank to stay anonymous)</label>
+        <input type="text" id="report-name" placeholder="Anonymous" />
+
+        <button type="submit" class="btn-primary">Submit Report</button>
+      </form>
+
+      <div id="report-result" class="result-card hidden"></div>
+    </section>
+
+    <!-- SAFETY TIPS -->
+    <section id="page-safety-tips" class="page">
+      <h2>Safety Tips</h2>
+      <p class="subtitle">Prevention guidelines and cyber safety best practices.</p>
+      <div id="safety-tips-list" class="safety-tips-list">Loading...</div>
+    </section>
+
+    <!-- LATEST ALERTS -->
+    <section id="page-alerts" class="page">
+      <h2>Latest Alerts</h2>
+      <p class="subtitle">Recent scam alerts and awareness updates.</p>
+      <div id="alerts-list" class="alerts-list">Loading...</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Scam Awareness Portal — running locally on your machine. Not a substitute for official cyber crime authorities.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
